@@ -36,6 +36,8 @@ Database Partitioning: As the rides table grows into the millions, we can partit
 Tech Stack & Tools
 Framework: Spring Boot 3.4 (Java 21).
 
+
+
 Security: Spring Security + JWT (for Rider/Driver authentication).
 
 Data Access: Spring Data JPA + Spring Data Redis.
@@ -43,3 +45,6 @@ Data Access: Spring Data JPA + Spring Data Redis.
 Messaging: WebSocket with STOMP protocol.
 
 Monitoring: New Relic Micrometer integration.
+
+<img width="1752" height="2336" alt="Gemini_Generated_Image_j700dyj700dyj700 (6)" src="https://github.com/user-attachments/assets/a92769dd-16c0-4c60-9f11-4f3023a0d3a9" />
+
