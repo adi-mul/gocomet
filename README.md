@@ -46,5 +46,5 @@ Messaging: WebSocket with STOMP protocol.
 
 Monitoring: New Relic Micrometer integration.
 
-<img width="1752" height="2336" alt="Gemini_Generated_Image_j700dyj700dyj700 (6)" src="https://github.com/user-attachments/assets/a92769dd-16c0-4c60-9f11-4f3023a0d3a9" />
+<img width="735" height="1103" alt="c62be56c2d7eca81825f59202feea95b" src="https://github.com/user-attachments/assets/7141ba7e-e584-4510-b784-29e5dc26a527" />
 
