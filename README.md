@@ -46,5 +46,5 @@ Messaging: WebSocket with STOMP protocol.
 
 Monitoring: New Relic Micrometer integration.
 
-<img width="735" height="1103" alt="c62be56c2d7eca81825f59202feea95b" src="https://github.com/user-attachments/assets/7141ba7e-e584-4510-b784-29e5dc26a527" />
+<img width="736" height="1308" alt="image" src="https://github.com/user-attachments/assets/0fd51dbb-b1f2-4eea-9cf9-f515eacc49cc" />
 
